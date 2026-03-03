@@ -1,0 +1,12 @@
+#rag demo
+OPENAI_API_KEY=<API KEY>
+
+# LangSmith observability (all RAG and ingest calls are traced)
+LANGSMITH_API_KEY=<API KEY>
+LANGSMITH_TRACING=true
+LANGSMITH_ENDPOINT=https://api.smith.langchain.com
+LANGSMITH_PROJECT="rag training"
+# Optional: LangChain also checks this
+LANGCHAIN_TRACING_V2=true
+
+
